@@ -28,6 +28,14 @@ If your friends are trying to join using a DNS record you configured, try giving
 they can connect. Not all ISPs will support IPv4 **and** IPv6, so you should ensure that both are mapped to DNS if
 you're dead set on going that route.
 
+### "Encryption Token Missing" when joining the server?
+
+You need to join via the in-game server manager, and not through the join menu. This is by the game's design.
+
+### My server is hanging/stuck on starting?
+
+Have you tried adding it via the in-game server manager? You use the server manager both to administrate the server, **and** to join it. The server will be waiting for you to claim it and configure it through this interface.
+
 ## General Checks
 
 Firstly, ensure that your Docker run or Docker Compose configuration matches that in
