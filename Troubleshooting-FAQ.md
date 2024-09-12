@@ -1,9 +1,9 @@
-## Introduction
+# Introduction
 
 Sorry to hear that you're experiencing issues with your server deployment! Hopefully this page can help to get you on
 track to building your factories.
 
-## FAQ
+# FAQ
 
 These apply to both Docker **and** non-Docker deployments.
 
@@ -36,7 +36,7 @@ You need to join via the in-game server manager, and not through the join menu. 
 
 Have you tried adding it via the in-game server manager? You use the server manager both to administrate the server, **and** to join it. The server will be waiting for you to claim it and configure it through this interface.
 
-## General Checks
+# General Checks
 
 Firstly, ensure that your Docker run or Docker Compose configuration matches that in
 the [README](https://github.com/wolveix/satisfactory-server). The configuration may change from time to time with game
@@ -45,7 +45,7 @@ updates, so even if it worked before, you should triple check everything (especi
 You should have **both** ports `7777/udp` **and** `7777/tcp` bound, and allowed through any firewalls (and port
 forwarded through your router).
 
-## Recover Saves
+# Recover Saves
 
 Is your Docker server currently running but either you didn't bind the config directory, or there was a permissions
 issue? **Don't panic!** Do not restart or rebuild the container. Go into the in-game server manager, and download your
