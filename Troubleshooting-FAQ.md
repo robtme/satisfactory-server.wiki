@@ -21,6 +21,10 @@ There's a networking issue between your server setup and the internet. The issue
 allowed **both** ports through your firewall (`7777/udp` **and** `7777/tcp`), and/or you haven't allowed **both** ports
 through your router via port forwarding.
 
+If your friends are trying to join using a DNS record you configured, try giving them the IP directly and see whether
+they can connect. Not all ISPs will support IPv4 **and** IPv6, so you should ensure that both are mapped to DNS if
+you're dead set on going that route.
+
 ## General Checks
 
 Firstly, ensure that your Docker run or Docker Compose configuration matches that in
@@ -29,3 +33,19 @@ updates, so even if it worked before, you should triple check everything (especi
 
 You should have **both** ports `7777/udp` **and** `7777/tcp` bound, and allowed through any firewalls (and port
 forwarded through your router).
+
+## Recover Saves
+
+Is your Docker server currently running but either you didn't bind the config directory, or there was a permissions
+issue? **Don't panic!** Do not restart or rebuild the container. Go into the in-game server manager, and download your
+save from there.
+
+If for whatever reason you can't access the server manager but the container is still online, you should be able to
+retrieve your saves like so:
+
+```shell
+docker cp satisfactory-server:/home/steam/.config/Epic/FactoryGame/Saved/SaveGames saves
+```
+
+_Make sure to swap `satisfactory-server` with your container name. Your saves should then be on your host's `./saves`
+directory._
