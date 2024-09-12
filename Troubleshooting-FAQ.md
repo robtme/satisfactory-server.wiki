@@ -7,6 +7,9 @@ track to building your factories.
 
 These apply to both Docker **and** non-Docker deployments.
 
+**Check the [1.0 Bugs](https://github.com/wolveix/satisfactory-server/wiki/1.0-Bugs) page first, if it's not a
+connectivity issue.**
+
 ### I'm hosting my server locally, my friends can connect remotely, but I can't! Help!
 
 You need to connect using your server's local IP.
