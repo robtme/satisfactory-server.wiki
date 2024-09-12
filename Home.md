@@ -5,4 +5,4 @@ Welcome to the satisfactory-server wiki!
 
 Non-Docker:
 
-- [Increase Max Players](Increase-Max-Players]
+- [Increase Max Players](Increase-Max-Players)
