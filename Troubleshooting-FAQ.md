@@ -58,5 +58,5 @@ retrieve your saves like so:
 docker cp satisfactory-server:/home/steam/.config/Epic/FactoryGame/Saved/SaveGames saves
 ```
 
-_Make sure to swap `satisfactory-server` with your container name. Your saves should then be on your host's `./saves`
+_Make sure to swap `satisfactory-server` with your container name. Your saves should then be in your host's `./saves`
 directory._
