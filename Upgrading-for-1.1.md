@@ -1,4 +1,4 @@
-Satisfactory is finally out of early access! 🎉
+Satisfactory has received it's first major update since coming out of early access! 🎉
 
 If you're not new here and looking to upgrade your setup, here's what you need to do:
 
