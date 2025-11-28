@@ -42,7 +42,7 @@ Firstly, ensure that your Docker run or Docker Compose configuration matches tha
 the [README](https://github.com/wolveix/satisfactory-server). The configuration may change from time to time with game
 updates, so even if it worked before, you should triple check everything (especially your port configuration).
 
-You should have **both** ports `7777/udp` **and** `7777/tcp` bound, and allowed through any firewalls (and port
+You should have **all three** ports `7777/udp`, `7777/tcp`, **and** `8888/tcp` bound, and allowed through any firewalls (and port
 forwarded through your router).
 
 # Recover Saves
